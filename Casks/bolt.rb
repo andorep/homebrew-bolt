@@ -1,6 +1,6 @@
 cask "bolt" do
-  version "2.0.0"
-  sha256 "dc91fc27c87b05a86cb47dcac5d5fbdd1042bf78f9c9b052947091cd71fd3aeb"
+  version "2.0.1"
+  sha256 "e6c704d71a25fd67ca6215140bf90b17feb9730cd2939d4a69a6e25e2ba0cbbb"
 
   url "https://github.com/andorep/homebrew-bolt/releases/download/v#{version}/Bolt-#{version}.dmg"
   name "Bolt"
