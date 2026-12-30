@@ -10,6 +10,8 @@ Official Homebrew tap for **Bolt** — a fast, native macOS Bruno-compatible (`.
 ## Install
 
 ```sh
+brew tap andorep/bolt
+brew trust andorep/bolt
 brew install --cask --no-quarantine andorep/bolt/bolt
 ```
 

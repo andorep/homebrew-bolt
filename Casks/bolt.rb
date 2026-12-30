@@ -8,7 +8,7 @@ cask "bolt" do
   homepage "https://github.com/andorep/homebrew-bolt"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Bolt.app"
   binary "#{appdir}/Bolt.app/Contents/Helpers/bolt-cli", target: "bolt-cli"
