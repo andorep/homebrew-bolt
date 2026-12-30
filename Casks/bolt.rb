@@ -17,4 +17,9 @@ cask "bolt" do
     "~/Library/Application Support/Bolt",
     "~/Library/Preferences/com.bolt.api.plist",
   ]
+
+  caveats <<~EOS
+    Bolt is ad-hoc signed (not Apple-notarized). If macOS Gatekeeper blocks it on first launch, run:
+      xattr -dr com.apple.quarantine "#{appdir}/Bolt.app"
+  EOS
 end

@@ -12,14 +12,14 @@ Official Homebrew tap for **Bolt** — a fast, native macOS Bruno-compatible (`.
 ```sh
 brew tap andorep/bolt
 brew trust andorep/bolt
-brew install --cask --no-quarantine andorep/bolt/bolt
+brew install --cask andorep/bolt/bolt
 ```
 
 This installs:
 - **Bolt.app** in `/Applications`
 - **`bolt-cli`** symlinked into your `PATH`
 
-> **Note:** `--no-quarantine` avoids macOS Gatekeeper blocking the app while builds are ad-hoc signed. If you installed without `--no-quarantine`, run once:
+> **Note:** Bolt is currently ad-hoc signed (not Apple-notarized). If macOS Gatekeeper blocks it on first launch, run once:
 > ```sh
 > xattr -dr com.apple.quarantine /Applications/Bolt.app
 > ```
@@ -27,7 +27,7 @@ This installs:
 ## Upgrade
 
 ```sh
-brew upgrade --cask --no-quarantine andorep/bolt/bolt
+brew upgrade --cask andorep/bolt/bolt
 ```
 
 ## Uninstall
